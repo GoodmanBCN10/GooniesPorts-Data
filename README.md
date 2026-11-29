@@ -87,9 +87,6 @@ Queremos dar un agradecimiento gigantesco a los desarrolladores, creadores y rep
 - 🔸 **TLOZ Twilight Princess Dusk** (v1.0)
   > *Agradecimientos al port original:* **[HayatoG](https://github.com/HayatoG/dusklight/)**
 
-- 🔸 **Star Fox** (v1.0)
-  > *Agradecimientos al port original:* **[HarbourMasters](https://github.com/HarbourMasters/Starship/)**
-
 - 🔸 **Disney Castle of Illusion** (v1.0)
   > *Agradecimientos al port original:* **[NaGaa95](https://github.com/NaGaa95/coi_nx)**
 
@@ -151,5 +148,8 @@ Queremos dar un agradecimiento gigantesco a los desarrolladores, creadores y rep
   > *Agradecimientos al port original:* **Comunidad**
 
 - 🔸 **Star Fox** (v1.0)
+  > *Agradecimientos al port original:* **Comunidad**
+
+- 🔸 **Dishonored** (v1.0)
   > *Agradecimientos al port original:* **Comunidad**
 
