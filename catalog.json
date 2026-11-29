@@ -1008,5 +1008,16 @@
         "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/starfox.jpg?raw=true",
         "description": "",
         "sourceUrl": ""
+    },
+    {
+        "name": "dishonored-nx",
+        "title": "Dishonored",
+        "category": "Ports",
+        "developer": "Comunidad",
+        "version": "1.0",
+        "directDownloadUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/dishonored-nx_part1.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/dishonored-nx_part2.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/dishonored-nx_part3.zip",
+        "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dishonored.jpg?raw=true",
+        "description": "",
+        "sourceUrl": ""
     }
 ]
