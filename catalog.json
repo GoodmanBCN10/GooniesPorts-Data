@@ -1019,5 +1019,16 @@
         "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dishonored.jpg?raw=true",
         "description": "",
         "sourceUrl": ""
-    }        
+    },
+    {
+        "name": "ounce2nx",
+        "title": "Donkey Kong Bananza - The Goonies",
+        "category": "Ports",
+        "developer": "Comunidad",
+        "version": "1.0",
+        "directDownloadUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part1.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part2.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part3.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part4.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part5.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part6.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/ounce2nx_part7.zip",
+        "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dkbananza.jpg?raw=true",
+        "description": "",
+        "sourceUrl": ""
+    }
 ]
