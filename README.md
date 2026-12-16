@@ -159,3 +159,6 @@ Queremos dar un agradecimiento gigantesco a los desarrolladores, creadores y rep
 - 🔸 **Mario Tennis Fever** (v1.0)
   > *Agradecimientos al port original:* **Comunidad**
 
+- 🔸 **Pokemon Pokopia - The Goonies** (v1.0)
+  > *Agradecimientos al port original:* **Comunidad**
+
