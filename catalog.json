@@ -1019,16 +1019,5 @@
         "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dishonored.jpg?raw=true",
         "description": "",
         "sourceUrl": ""
-    },
-    {
-        "name": "Donkey Kong Bananza",
-        "title": "Donkey Kong Bananza",
-        "category": "Ports",
-        "developer": "Comunidad",
-        "version": "1.0",
-        "directDownloadUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part1.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part2.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part3.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part4.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part5.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part6.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/Donkey.Kong.Bananza_part7.zip",
-        "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dkbananza.jpg?raw=true",
-        "description": "",
-        "sourceUrl": ""
-    }
+    }        
 ]
