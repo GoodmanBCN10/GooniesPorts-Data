@@ -156,3 +156,6 @@ Queremos dar un agradecimiento gigantesco a los desarrolladores, creadores y rep
 - 🔸 **Donkey Kong Bananza - The Goonies** (v1.0)
   > *Agradecimientos al port original:* **Comunidad**
 
+- 🔸 **Mario Tennis Fever** (v1.0)
+  > *Agradecimientos al port original:* **Comunidad**
+
