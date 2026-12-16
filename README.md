@@ -153,3 +153,6 @@ Queremos dar un agradecimiento gigantesco a los desarrolladores, creadores y rep
 - 🔸 **Dishonored** (v1.0)
   > *Agradecimientos al port original:* **Comunidad**
 
+- 🔸 **Donkey Kong Bananza** (v1.0)
+  > *Agradecimientos al port original:* **Comunidad**
+
