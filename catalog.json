@@ -1021,17 +1021,6 @@
         "sourceUrl": ""
     },
     {
-        "name": "DKBananza",
-        "title": "Donkey Kong Bananza - The Goonies",
-        "category": "Ports",
-        "developer": "Comunidad",
-        "version": "1.0",
-        "directDownloadUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part1.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part2.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part3.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part4.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part5.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part6.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/DKBananza_part7.zip",
-        "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dkbananza.jpg?raw=true",
-        "description": "",
-        "sourceUrl": ""
-    },
-    {
         "name": "MarioTennisFever",
         "title": "Mario Tennis Fever",
         "category": "Ports",
