@@ -1041,5 +1041,16 @@
         "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/dkbananza.jpg?raw=true",
         "description": "",
         "sourceUrl": ""
+    },
+    {
+        "name": "codmw",
+        "title": "Call of Duty 4: Modern Warfare",
+        "category": "Ports",
+        "developer": "Comunidad",
+        "version": "1.0",
+        "directDownloadUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/codmw_part1.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/codmw_part2.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/codmw_part3.zip,https://github.com/GoodmanBCN10/GooniesPorts-Data/releases/download/juegos/codmw_part4.zip",
+        "posterUrl": "https://github.com/GoodmanBCN10/GooniesPorts-Data/blob/main/COD4MF.jpg?raw=true",
+        "description": "",
+        "sourceUrl": ""
     }
 ]
